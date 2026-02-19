@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "131365090726",
+    "project_id": "bigsoft-6d732",
+    "storage_bucket": "bigsoft-6d732.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:131365090726:android:8e66b6ed6c5754daf84b67",
+        "android_client_info": {
+          "package_name": "com.example.total_com_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkhdrhcYAlgvZiBNbVITyryEvw5sOoGlk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
